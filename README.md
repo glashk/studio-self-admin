@@ -73,3 +73,4 @@ To test mobile responsiveness:
 # studio-self-admin
 # studio-self-admin
 # studio-self-admin
+# studio-self-tbilis-admin
